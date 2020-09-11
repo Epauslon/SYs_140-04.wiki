@@ -1,0 +1,7 @@
+Welcome to the SYs_140-04 wiki!
+
+Lab 0: Pinging the Skiff machine and obtaining the IP address 
+
+Journal 1: Binary is the computer’s way of telling when an electric current is on or off (1 or 0). Each binary number needs to be 2x greater than the previous place value. Once you exceed 0-9 you continue with letters in base 12 or hexadecimal numbers. Hexadecimal uses digits 0–9 and characters staring from ‘A’ to ‘F’ which altogether contains 16 different values. A single hexadecimal digit can be represented by 4 binary digits. 
+
+Lab 1: Number systems (hexadecimal, binary, ASCII) 
