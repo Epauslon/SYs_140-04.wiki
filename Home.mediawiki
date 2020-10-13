@@ -5,3 +5,11 @@ Lab 0: Pinging the Skiff machine and obtaining the IP address
 Journal 1: Binary is the computer’s way of telling when an electric current is on or off (1 or 0). Each binary number needs to be 2x greater than the previous place value. Once you exceed 0-9 you continue with letters in base 12 or hexadecimal numbers. Hexadecimal uses digits 0–9 and characters staring from ‘A’ to ‘F’ which altogether contains 16 different values. A single hexadecimal digit can be represented by 4 binary digits. 
 
 Lab 1: Number systems (hexadecimal, binary, ASCII) 
+
+Journal 2: This chapter discussed the components commonly found on a motherboard and their purpose. The main component of the motherboard is the CPU, the brain of the computer. How the motherboard interacts with the CPU mainly is through leads on the motherboard that relay electrical symbols to the rest of the components on the board.  The eyes of the system can be equated with the GPU, a separate processor for images, and most commonly used for processing game visuals. 
+
+Lab 2: Discussing the processors of computers and the processors in our phones and different competing phones
+
+journal 3: Process lab testing memory volatility
+
+Journal 4: Went over the parts and functions of hard drives and solid-state drives 
